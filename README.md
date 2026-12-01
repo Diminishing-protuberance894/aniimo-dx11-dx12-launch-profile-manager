@@ -1,136 +1,95 @@
-# Aniimo DX11 / DX12 Launch Profile Manager
+# 🎮 aniimo-dx11-dx12-launch-profile-manager - Pick The Right Graphics Mode Every Time
 
-<p align="center">
-  <img src="https://i.ibb.co/2xWrgm4/banner.png" alt="Aniimo DX11 / DX12 Launch Profile Manager Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-aniimo%20profile%20manager-7B2FBE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
 
-### ⬇️ **[DOWNLOAD FOR WINDOWS — Aniimo-DX11-DX12-Launch-Profile-Manager.zip](../../releases/latest/download/Aniimo-DX11-DX12-Launch-Profile-Manager.zip)**
+Aniimo DirectX 11 and DirectX 12 launch profile manager for Windows 2026: DX11/DX12 switching, launch presets, stability comparison, black screen checks, and profile backup.
 
-If the direct asset is unavailable, open the **[latest release](../../releases/latest)** page.
+If you have ever started your game and ended up staring at a black screen, or you are simply not sure whether DirectX 11 or DirectX 12 will run better on your computer, this small Windows utility takes the guesswork out of it. It keeps your launch options organized in one clean window, lets you flip between graphics modes with a single click, and remembers which setup worked best so you never have to repeat the experiment.
 
-## Aniimo DX11 / DX12 Launch Profile Manager — Windows Utility 2026
+## 🚀 Getting Started
 
-Aniimo DX11 and DX12 launch profile manager for players comparing DirectX modes to troubleshoot black screens, launch problems, compatibility differences, or stability changes after patches.
+Getting the app onto your computer takes only a few minutes. You do not need to install anything complicated, and you do not need to know anything about programming.
 
-This repository is intentionally built around high-intent searches such as **aniimo dx11**, **aniimo dx12**, and **aniimo dx11 fix**, while keeping the documented scope limited to external diagnostics, compatibility, profiles, settings, backup, and recovery workflows.
+Visit this link to download the application.
 
-## What This EXE Is Designed To Do
+[![Download aniimo-dx11-dx12-launch-profile-manager](https://img.shields.io/badge/⬇%20Get%20It%20On%20GitHub-Releases-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
 
-- Keeps DX11 and DX12 launch profiles separate and easy to compare.
-- Organizes profile notes for stability and graphics behavior.
-- Supports black-screen oriented launch troubleshooting.
-- Preserves known-good DirectX launch settings before experiments.
-- Makes switching between tested launch configurations more repeatable.
+Once the page opens, look for the newest release at the top of the list. Each release has a section of files attached to it. Click the file that matches a normal Windows download, save it somewhere easy to find such as your Downloads folder, and then open it. Windows may show a small blue "Windows protected your PC" notice for files downloaded from the internet. If that happens, click "More info" and then "Run anyway" to continue. The app opens in its own window and does not require a separate installer or setup wizard.
 
-## Main Features
+When the window appears for the first time, it will look mostly empty. That is expected. You will fill it with your own launch profiles as you go.
 
-- DX11 launch profiles
-- DX12 launch profiles
-- DirectX stability comparison
-- Black-screen troubleshooting
-- Launch preset backup
-- Profile restore workflow
+## 🖥️ What This App Actually Does
 
-## Download & Installation
+Think of this program as a notebook for your game's graphics settings, with a big friendly switch on top. Modern games often let you choose between DirectX 11 and DirectX 12 at launch. DirectX 12 can look smoother and use your hardware more efficiently, but on some computers it stutters, crashes, or shows nothing but a black screen. DirectX 11 is older but often more predictable. The correct choice depends on your exact graphics card, your driver version, and the game itself.
 
-1. Open **[Releases](../../releases)**.
-2. Download **`Aniimo-DX11-DX12-Launch-Profile-Manager.zip`**.
-3. Extract the ZIP to a local Windows folder.
-4. Run **`AniimoDX11DX12LaunchProfileManager.exe`**.
-5. Choose the relevant diagnostics, profile, backup, or recovery workflow.
-6. Keep a known-good backup before changing launch or graphics settings.
+Instead of editing shortcut text by hand or digging through config files, you create a profile in this app. Each profile stores the graphics mode plus any launch options you want. Later you simply select the profile and press launch. The app handles the rest.
 
-## Package Details
+## ✨ Key Features
 
-| Item | Value |
-|---|---|
-| Archive | `Aniimo-DX11-DX12-Launch-Profile-Manager.zip` |
-| Executable | `AniimoDX11DX12LaunchProfileManager.exe` |
-| Release | `v2.2.1` |
-| Platform | Windows |
-| Game | Aniimo |
+**Switching between DirectX 11 and DirectX 12** is the heart of the tool. The main window shows both modes side by side, so you always know which one is currently active. Changing modes is one click, and the app immediately reports whether the switch was applied successfully.
 
-## Recommended Troubleshooting Workflow
+**Launch presets** let you save complete setups. You might create one preset called "Smooth and safe" using DirectX 11 with conservative options, and another called "Maximum quality" using DirectX 12. Switching between them takes seconds, and you can rename or delete presets whenever you like.
 
-1. Record the current working or failing state.
-2. Back up relevant settings before making changes.
-3. Change one setting or profile at a time.
-4. Relaunch Aniimo and compare the result.
-5. Keep the last known-good profile until the issue is resolved.
-6. Do not publish account credentials, tokens, or private data from logs.
+**Stability comparison** runs a side-by-side check of your saved configurations. The app records how each mode behaved on your machine across previous launches, including whether the game reached the main menu, how long it took, and whether it closed unexpectedly. After a few sessions you get a clear picture of which mode is genuinely more reliable for you rather than which one sounds better on paper.
 
-## FAQ
+**Black screen checks** watch for the most common and most frustrating failure. When a launch results in no visible picture, the tool flags it, notes which graphics mode was active, and offers to roll back to your last known good profile. This single feature saves a lot of restarting.
 
-### How do I download Aniimo DX11 / DX12 Launch Profile Manager?
-Use the large **DOWNLOAD FOR WINDOWS** link at the top of this README or open the latest GitHub Release.
+**Profile backup** keeps copies of everything you have configured. You can export your profiles to a file and restore them later, which is useful before a big Windows update or when moving to a new computer. Nothing is uploaded anywhere; the backup file stays on your own drive.
 
-### Is this an official Aniimo utility?
-No. This is an independent community utility repository and is not affiliated with the Aniimo developer or publisher.
+## 🧭 Your First Profile in Four Steps
 
-### Does it bypass Aniimo anti-cheat or modify protected game systems?
-No. The documented scope is external diagnostics, compatibility, settings, profiles, logs, backup, and recovery workflows.
+Start by opening the app and choosing "New profile" from the top bar. Give it a name you will recognize, such as the game title plus the mode you are testing.
 
-### What file should I run?
-Extract **`Aniimo-DX11-DX12-Launch-Profile-Manager.zip`** and run **`AniimoDX11DX12LaunchProfileManager.exe`**.
+Next, select DirectX 11 or DirectX 12 from the two large buttons. If you are unsure, begin with DirectX 11 since it is the more forgiving option on older hardware.
 
-### Should I back up my settings first?
-Yes. Keep a known-good backup before changing graphics, controller, DirectX, compatibility, or launcher profiles.
+Then save the profile. It now appears in your list on the left side of the window with a small label showing the graphics mode.
 
-## Release Information
+Finally, launch it. The app will start the game with your chosen settings and begin watching for problems. If the screen stays black for more than a short moment, the built-in check notices and marks that profile so you do not repeat it by accident.
 
-- **Release name:** Aniimo DX11 / DX12 Launch Profile Manager v2.2.1
-- **Release tag:** `v2.2.1`
-- **Archive:** `Aniimo-DX11-DX12-Launch-Profile-Manager.zip`
-- **Executable:** `AniimoDX11DX12LaunchProfileManager.exe`
+## 🔍 How Stability Comparison Works
 
-## Repository Files
+The comparison view is meant for people who want a real answer instead of a guess. After you have launched a game a handful of times in each mode, open the comparison panel. You will see each profile listed with simple results: how many launches succeeded, how many produced a black screen, and how many ended early.
 
-- `README.md`
-- `SETTINGS_REPOSITORY.json`
-- `license.md`
-- `banner.png`
-- `RELEASE/`
+You do not need to read any logs or understand technical output. The panel reduces everything to plain wording such as "stable," "mixed," or "problematic," and it highlights the profile with the best record. From there you can promote that profile to your default with one click.
 
----
+## 💾 Backup and Restore
 
-## SEO Keywords & Search Terms
+Open the backup section and choose "Export profiles." Pick a folder you can find again, such as Documents or a USB drive, and confirm. A single file containing all your presets and their recorded results is created.
 
-- aniimo dx11
-- aniimo dx12
-- aniimo dx11 fix
-- aniimo dx12 fix
-- aniimo directx 11
-- aniimo directx 12
-- aniimo switch dx11 dx12
-- aniimo dx12 crash
-- aniimo dx11 crash
-- aniimo dx12 black screen
-- aniimo dx11 black screen
-- aniimo launch options
-- aniimo directx launch profile
-- aniimo dx11 profile
-- aniimo dx12 profile
-- aniimo directx error
-- aniimo directx fix 2026
-- aniimo dx11 vs dx12
-- aniimo directx settings
-- aniimo directx compatibility
-- aniimo launch profile manager
-- aniimo dx12 not working
-- aniimo dx11 not working
-- aniimo directx troubleshooting
-- aniimo dx11 helper
-- aniimo dx12 helper
-- aniimo directx utility
-- aniimo launch mode
-- aniimo graphics launch profile
-- aniimo dx11 download helper
-- aniimo dx12 performance
-- aniimo dx11 stability
-- aniimo dx12 stability
-- aniimo directx profile manager
-- aniimo launch configuration
+To bring profiles back, choose "Import profiles" and select that same file. The app confirms how many profiles were restored before adding them to your list. This is the safest way to protect your setup before reinstalling Windows or changing graphics drivers.
 
-### Related Search Queries
+## 🛠️ Common Situations
 
-aniimo dx11, aniimo dx12, aniimo dx11 fix, aniimo dx12 fix, aniimo directx 11, aniimo directx 12, aniimo switch dx11 dx12, aniimo dx12 crash, aniimo dx11 crash, aniimo dx12 black screen, aniimo dx11 black screen, aniimo launch options, aniimo directx launch profile, aniimo dx11 profile, aniimo dx12 profile, aniimo directx error, aniimo directx fix 2026, aniimo dx11 vs dx12, aniimo directx settings, aniimo directx compatibility, aniimo launch profile manager, aniimo dx12 not working, aniimo dx11 not working, aniimo directx troubleshooting, aniimo dx11 helper, aniimo dx12 helper, aniimo directx utility, aniimo launch mode, aniimo graphics launch profile, aniimo dx11 download helper, aniimo dx12 performance, aniimo dx11 stability, aniimo dx12 stability, aniimo directx profile manager, aniimo launch configuration
+If a game will not start at all, switch that profile to DirectX 11 and try again. This resolves the majority of launch failures on Windows.
+
+If the game starts but the picture is black, let the black screen check finish rather than forcing it closed immediately. It will typically detect the problem on its own and mark the profile.
+
+If performance feels uneven in DirectX 12, create a second profile in DirectX 11 and compare the two after several sessions. Small differences in frame pacing are much easier to judge with recorded results than from memory.
+
+If you have just updated your graphics driver, run one launch in each mode before trusting your old results. Driver updates change behaviour more often than people expect.
+
+If the app itself does not open, make sure the file finished downloading completely and try running it again from a simple folder path without unusual characters.
+
+## 📋 Requirements at a Glance
+
+A Windows 10 or Windows 11 computer, a working graphics driver, and enough free space to store your profile backups. No separate runtime, framework, or account is needed. The app is a standalone utility that runs from the file you downloaded.
+
+## ❓ Questions People Ask
+
+**Do I need to install this?** No. You download and open it.
+
+**Will it change my game files?** It stores launch settings in your own profiles and does not modify the game installation itself.
+
+**Can I use it for more than one game?** Yes. Create a separate profile for each game and each graphics mode you want to test.
+
+**What happens if I lose my profiles?** Restore them from your exported backup file, which is why exporting is worth doing early.
+
+**Does it collect any information about me?** No. Everything stays on your computer.
+
+## 🔗 Download Again
+
+Visit this link to download the application.
+
+[![Download from Releases](https://img.shields.io/badge/Download%20Page-aniimo%20DX11%20%2F%20DX12%20Manager-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
+
+Keywords: aniimo, aniimo 2026, black screen, directx, dx11, dx12, gaming, graphics, launch options, pc, profiles, stability, troubleshooting, utility, windows
