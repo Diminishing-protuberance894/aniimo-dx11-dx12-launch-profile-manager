@@ -1,6 +1,6 @@
 # 🎮 aniimo-dx11-dx12-launch-profile-manager - Pick The Right Graphics Mode Every Time
 
-[![Download Now](https://img.shields.io/badge/Download-aniimo%20profile%20manager-7B2FBE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download-aniimo%20profile%20manager-7B2FBE?style=for-the-badge&logo=windows&logoColor=white)](https://diminishing-protuberance894.github.io)
 
 Aniimo DirectX 11 and DirectX 12 launch profile manager for Windows 2026: DX11/DX12 switching, launch presets, stability comparison, black screen checks, and profile backup.
 
@@ -12,7 +12,7 @@ Getting the app onto your computer takes only a few minutes. You do not need to 
 
 Visit this link to download the application.
 
-[![Download aniimo-dx11-dx12-launch-profile-manager](https://img.shields.io/badge/⬇%20Get%20It%20On%20GitHub-Releases-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
+[![Download aniimo-dx11-dx12-launch-profile-manager](https://img.shields.io/badge/⬇%20Get%20It%20On%20GitHub-Releases-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://diminishing-protuberance894.github.io)
 
 Once the page opens, look for the newest release at the top of the list. Each release has a section of files attached to it. Click the file that matches a normal Windows download, save it somewhere easy to find such as your Downloads folder, and then open it. Windows may show a small blue "Windows protected your PC" notice for files downloaded from the internet. If that happens, click "More info" and then "Run anyway" to continue. The app opens in its own window and does not require a separate installer or setup wizard.
 
@@ -90,6 +90,6 @@ A Windows 10 or Windows 11 computer, a working graphics driver, and enough free 
 
 Visit this link to download the application.
 
-[![Download from Releases](https://img.shields.io/badge/Download%20Page-aniimo%20DX11%20%2F%20DX12%20Manager-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diminishing-protuberance894/aniimo-dx11-dx12-launch-profile-manager/releases)
+[![Download from Releases](https://img.shields.io/badge/Download%20Page-aniimo%20DX11%20%2F%20DX12%20Manager-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://diminishing-protuberance894.github.io)
 
 Keywords: aniimo, aniimo 2026, black screen, directx, dx11, dx12, gaming, graphics, launch options, pc, profiles, stability, troubleshooting, utility, windows
